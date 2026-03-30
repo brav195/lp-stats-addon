@@ -1,0 +1,66 @@
+/* =============================================
+   LearnPress Stats Addon – Frontend Shortcode
+   ============================================= */
+
+.lp-stats-shortcode {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 28px 24px;
+    color: #fff;
+    text-align: center;
+    margin: 24px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.lp-stats-shortcode__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 20px;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+
+.lp-stats-shortcode__grid {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.lp-stats-sc-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 90px;
+}
+
+.lp-stats-sc-item__icon {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.lp-stats-sc-item__count {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,.15);
+}
+
+.lp-stats-sc-item__label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: rgba(255,255,255,.85);
+}
+
+@media (max-width: 480px) {
+    .lp-stats-shortcode__grid {
+        gap: 20px;
+    }
+    .lp-stats-sc-item__count {
+        font-size: 28px;
+    }
+}

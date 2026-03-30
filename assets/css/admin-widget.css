@@ -1,0 +1,79 @@
+/* =============================================
+   LearnPress Stats Addon – Admin Dashboard Widget
+   ============================================= */
+
+.lp-stats-widget-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Grid 3 cột đều nhau */
+.lp-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+/* Card cơ bản */
+.lp-stats-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 12px;
+    border-radius: 8px;
+    border-left: 4px solid transparent;
+    background: #f8f9fa;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.lp-stats-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+/* Màu sắc phân biệt từng card */
+.lp-stats-card--courses   { border-left-color: #4f46e5; background: #f0f0ff; }
+.lp-stats-card--students  { border-left-color: #0ea5e9; background: #f0f9ff; }
+.lp-stats-card--completed { border-left-color: #22c55e; background: #f0fdf4; }
+
+.lp-stats-card__icon {
+    font-size: 28px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.lp-stats-card__body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.lp-stats-card__number {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+    color: #1e293b;
+}
+
+.lp-stats-card__label {
+    font-size: 11px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+}
+
+/* Dòng thời gian cập nhật */
+.lp-stats-updated {
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 4px 0 0;
+    text-align: right;
+}
+
+/* Responsive: 1 cột trên màn hình nhỏ */
+@media (max-width: 1199px) {
+    .lp-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
